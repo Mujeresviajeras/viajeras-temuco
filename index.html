@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViajeR@S Temuco</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+body {background:#f5f7fa;}
+
+header {
+position:fixed;width:100%;top:0;
+background:rgba(0,0,0,0.85);
+color:white;
+display:flex;justify-content:space-between;
+padding:15px 40px;z-index:1000;
+}
+
+nav a {color:white;margin-left:20px;text-decoration:none;}
+
+.hero {
+height:100vh;
+background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover;
+display:flex;align-items:center;justify-content:center;
+text-align:center;color:white;
+}
+
+.hero h2 {font-size:3em;}
+
+.btn {
+background:#ff3c00;
+color:white;
+padding:14px 28px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+margin-top:10px;
+font-weight:bold;
+}
+
+section {padding:80px 40px;text-align:center;}
+
+.cards {display:flex;justify-content:center;flex-wrap:wrap;}
+
+.card {
+background:white;margin:15px;
+border-radius:15px;width:300px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+transition:0.3s;
+position:relative;
+}
+
+.card:hover {transform:scale(1.05);}
+.card img {width:100%;height:200px;object-fit:cover;}
+
+.price {
+color:#ff3c00;
+font-weight:bold;
+font-size:20px;
+margin:10px;
+}
+
+.badge {
+position:absolute;
+top:10px;left:10px;
+background:red;color:white;
+padding:5px 10px;
+border-radius:10px;
+font-size:12px;
+}
+
+.urgente {
+color:red;
+font-size:13px;
+font-weight:bold;
+}
+
+.testimonios {
+background:#111;color:white;
+}
+
+.whatsapp {
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;
+padding:18px 22px;border-radius:50px;
+text-decoration:none;font-weight:bold;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+0% {transform:scale(1);}
+50% {transform:scale(1.1);}
+100% {transform:scale(1);}
+}
+
+.countdown {
+color:#ff3c00;
+font-weight:bold;
+margin-top:5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ViajeR@S Temuco</h1>
+<nav>
+<a href="#paquetes">Viajes</a>
+<a href="#testimonios">Opiniones</a>
+<a href="#contacto">Reservar</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h2>🔥 CUPOS LIMITADOS ESTA SEMANA</h2>
+<p>Más de 500 personas ya viajaron con nosotros</p>
+<a href="#paquetes" class="btn">RESERVAR AHORA</a>
+</div>
+</div>
+
+<section id="paquetes">
+<h2>🚨 OFERTAS ACTIVAS</h2>
+
+<div class="cards">
+
+<div class="card">
+<span class="badge">🔥 QUEDAN 5</span>
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<h3>Termas de Manquecura</h3>
+<p class="price">$17.000</p>
+<p class="urgente">Salida 3 de abril</p>
+<p class="countdown" id="t1"></p>
+<a href="https://wa.me/56994774065?text=Hola,%20quiero%20reservar%20Termas%20de%20Manquecura%20antes%20que%20se%20llene" class="btn">🔥 Reservar ahora</a>
+</div>
+
+<div class="card">
+<span class="badge">🔥 QUEDAN 8</span>
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<h3>Trifrontera</h3>
+<p class="price">$360.000</p>
+<p class="urgente">20 al 28 abril</p>
+<p class="countdown" id="t2"></p>
+<a href="https://wa.me/56994774065?text=Hola,%20quiero%20Trifrontera%20antes%20que%20suba%20el%20precio" class="btn">🔥 Cotizar</a>
+</div>
+
+<div class="card">
+<span class="badge">🔥 ALTA DEMANDA</span>
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<h3>Camboriú</h3>
+<p class="price">$680.000</p>
+<p class="urgente">Junio - Julio</p>
+<a href="https://wa.me/56994774065?text=Hola,%20quiero%20Camboriu%20cupos%20limitados" class="btn">🔥 Reservar</a>
+</div>
+
+<div class="card">
+<span class="badge">🍷 EVENTO</span>
+<img src="https://images.unsplash.com/photo-1514361892635-6b07e2c43c94">
+<h3>Ruta del Vino</h3>
+<p class="price">$25.000</p>
+<p class="urgente">11 de abril</p>
+<p class="countdown" id="t3"></p>
+<a href="https://wa.me/56994774065?text=Hola,%20quiero%20Ruta%20del%20Vino%20antes%20que%20se%20agote" class="btn">🔥 Reservar</a>
+</div>
+
+</div>
+</section>
+
+<section id="testimonios" class="testimonios">
+<h2>⭐ Opiniones reales</h2>
+
+<div class="cards">
+
+<div class="card">
+<p>"Me hablaron al tiro por WhatsApp y viajé sin problemas"</p>
+<h4>- Camila</h4>
+</div>
+
+<div class="card">
+<p>"Pensé que era falso pero todo 100% real 🔥"</p>
+<h4>- Diego</h4>
+</div>
+
+<div class="card">
+<p>"Ya quiero viajar de nuevo con ustedes"</p>
+<h4>- Fernanda</h4>
+</div>
+
+</div>
+</section>
+
+<section id="contacto">
+<h2>🚀 Reserva antes que suba el precio</h2>
+<p>Haz clic y te respondemos en minutos</p>
+<a href="https://wa.me/56994774065?text=Hola,%20quiero%20reservar%20un%20viaje%20ahora" class="btn">Hablar por WhatsApp</a>
+</section>
+
+<footer style="background:#111;color:white;padding:20px;">
+<p>© 2026 ViajeR@S Temuco</p>
+</footer>
+
+<a href="https://wa.me/56994774065" target="_blank" class="whatsapp">💬 Reservar</a>
+
+<script>
+// contador simple (urgencia)
+function countdown(id, fecha){
+let el = document.getElementById(id);
+setInterval(()=>{
+let now = new Date();
+let diff = new Date(fecha) - now;
+
+let d = Math.floor(diff/1000/60/60/24);
+let h = Math.floor(diff/1000/60/60)%24;
+
+if(diff>0){
+el.innerHTML = "⏳ Quedan "+d+"d "+h+"h";
+}else{
+el.innerHTML = "🚨 Últimas horas";
+}
+},1000);
+}
+
+countdown("t1","Apr 3, 2026 07:30:00");
+countdown("t2","Apr 20, 2026 07:00:00");
+countdown("t3","Apr 11, 2026 07:00:00");
+</script>
+
+</body>
+</html>
